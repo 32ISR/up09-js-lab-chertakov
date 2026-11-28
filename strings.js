@@ -21,3 +21,13 @@ console.log(
 let distDate = "2025-03-15";
 let splitDate = distDate.split("-");
 console.log(splitDate[2] + "." + splitDate[1] + "." + splitDate[0]);
+
+//4
+let str = "Node.js разработчик";
+
+console.log(str.startsWith("Node"));
+console.log(str.endsWith("разработчик"));
+
+//5
+let numfo = '42';
+console.log(numfo.padStart(8, '0'));

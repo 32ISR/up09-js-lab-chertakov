@@ -12,8 +12,8 @@ let rnd = Math.random(1, 10);
 console.log(Math.floor(rnd));
 
 // 4
-console.log(isNaN("100" / 5));
-console.log(isNaN("сто" / 5));
+console.log('"100" / 5: ' + isNaN("100" / 5));
+console.log('"сто" / 5: ' + isNaN("сто" / 5));
 
 // 5
 console.log(Math.max(14, -3, 77, 0, -100, 42));
